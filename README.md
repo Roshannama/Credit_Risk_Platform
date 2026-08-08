@@ -3,7 +3,7 @@
 A small machine-learning-based prototype for predicting the probability of loan default.
 
 The project uses the **Home Credit Default Risk** dataset and focuses mainly on:
-
+Download the data through Kaggle website "Home Credit Default Risk" https://www.kaggle.com/competitions/home-credit-default-risk/data
 - Exploratory Data Analysis
 - Data Cleaning
 - Feature Engineering
